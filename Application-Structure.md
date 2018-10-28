@@ -72,7 +72,7 @@
     ├── package.json                                      # specifics of npm packages and application
     └── server.js                                         # kickoff the app
 
-Get up with Jason Schmitt if you want to know the environment variables for the ignored .env file - functionality will not work for api keys and secret creds without those.
+Get up with me if you want to know the environment variables for the ignored .env file - functionality will not work for api keys and secret creds without those.
 
 
 ## Tech Used
