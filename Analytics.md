@@ -13,5 +13,4 @@ As more events are captured, we will add ones we wish to capture and document th
 | Click     | Header Username       | n/a      | n/a      |
 | git diff     | git diff       | git diff      | git diff      |
 
-Event Label: (if logged in) firstName: Jason | lastName: Schmitt | teamName: Slingers
-Event Label: (if not logged in) firstName: guest | lastName: guest | teamName: guest
+
