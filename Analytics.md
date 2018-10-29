@@ -7,10 +7,10 @@ As more events are captured, we will add ones we wish to capture and document th
 
 # Events captured
 ### User
-| Event Category | Event Action | Event Label (logged in) | Event Label (not logged in) |
-|    :---:     |     :---:      |     :---:     |     :---:     |
-| User Data    | User           | firstName: Jason , lastName: Schmitt , teamName: Slingers  | firstName: guest , lastName: guest , teamName: guest    |
-| Click     | Header Username       | n/a      | n/a      |
-| git diff     | git diff       | git diff      | git diff      |
+| Event Category | Event Action | Event Label (logged in) | Event Label (not logged in) | Description |
+|    :---:     |     :---:      |     :---:     |     :---:     |     :---:     |
+| User Data    | User           | firstName: Jason , lastName: Schmitt , teamName: Slingers  | firstName: guest , lastName: guest , teamName: guest    | Gather user info |
+| Click     | Header Username       | n/a      | n/a      | Click on username in the header (not a link, just the users text name) |
+| git diff     | git diff       | git diff      | git diff      | desc |
 
 
