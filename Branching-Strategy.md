@@ -1,3 +1,9 @@
+### Branching Strategy
+
+### Branch naming strategy
+
+TODO: here we show how we will name our branches to link back to our stories.
+
 ### Branching process
 
 - Master is a 🔒protected branch🔒. This means we need at least 1 approval before we merge into our master branch. (having the master branch protected helps so we know for sure what is going into master, and noone can accidentally push code to it and break our site)
