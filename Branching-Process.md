@@ -6,7 +6,7 @@
 - Feature A and Feature B are branches where we code our tasks. Once finished with making your edits, we merge that branch into develop. At the end of everyday, develop gets merged into master.
 - Then develop is updated with the latest version of master, and the process happens all over again.
 
-![screenshot](./public/assets/images/branching.jpg)
+![](http://www.laligadelcaballeroordinario.com/public/assets/images/branching.jpg)
 
 ### Branching process cont
 ```
